@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# ML artifacts (large files - remove from gitignore if you want to push them)
+*.pkl
+*.h5
+*.npy
+brain_tumor_dataset/
+demo_images/
+
+# IDE
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
